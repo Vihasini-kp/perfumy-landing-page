@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    background-color: skyblue;
+    color: white;
+    padding: 15px;
+}
+li,ul,h1{
+    display: inline;
+}
+ul{
+    margin-left: 70%;
+}
+li{
+    color: grey;
+    cursor: pointer;
+}
+/*hover means whenever we touch the content the colour changes*/
+li:hover{
+    color: black;
+}
+input{
+        width: 60%;
+        padding: 15px;
+ }
+.searchbar{
+    padding: 50px;
+    text-align: center;
+    /*text align center makes both the text and inline element*/
+} 
+.box1{
+  border-color: black;
+  border-width: 2px;
+  border-style: solid; 
+  display: inline-block;
+  width: 275px;
+}
+.box2{
+  border-color: black;
+  border-width: 2px;
+  border-style: solid; 
+  display: inline-block;
+  width: 275px;
+}
+
+.box3{
+  border-color: black;
+  border-width: 2px;
+  border-style: solid; 
+  display: inline-block;
+  width: 275px;
+}
+
+.box1:hover,.box2:hover,.box3:hover{
+    background-color: rgb(216, 133, 147);
+    color: white;
+}
+.products{
+    text-align: center;
+}
+
+.about{
+    text-align: center;
+    margin-top: 20px;
+    padding: 20px;
+}
+
+.contact{
+    background-color:skyblue;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+    
